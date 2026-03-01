@@ -109,7 +109,7 @@ footer {
 <body>
 
 <header>
-    <h1> daksh  Shoe Store</h1>
+    <h1>  Shoe Store</h1>
 </header>
 
 <nav>
